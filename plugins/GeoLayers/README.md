@@ -37,29 +37,41 @@ The map view starts blank on purpose: free map servers forbid plugins from hard-
 
 ## Screenshots
 
-### Region: choose an area and bring the data in
+![GeoLayers](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Cover.jpg)
 
-![Region](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_01_region.png)
+### A real place, built in the editor
 
-### Terrain
+![A real place, built in the editor](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_01_site.png)
 
-![Terrain](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_05_terrain.png)
+### Choose an area
 
-### Roads
+![Choose an area](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_02_region.png)
 
-![Roads](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_04_roads.png)
+### Terrain and imagery
 
-### Data: style from a spreadsheet
+![Terrain and imagery](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_03_terrain.png)
 
-![Data](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_03_data.png)
+### Buildings and streets
 
-### Attribute table
+![Buildings and streets](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_04_city.png)
 
-![Attribute table](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_06_attributes.png)
+### Terrain analysis: slope
 
-### Bake
+![Terrain analysis: slope](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_05_slope.png)
 
-![Bake](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_08_bake.png)
+### Elevation and contours
+
+![Elevation and contours](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_06_elevation.png)
+
+### Your data, any basemap
+
+![Your data, any basemap](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_07_basemaps.png)
+
+### PCG and baking
+
+![PCG and baking](https://raw.githubusercontent.com/lAvArt/FAB-Plugins-Hub/main/plugins/GeoLayers/Resources/Gallery/geolayers_gallery_08_bake.png)
+
+Map data © OpenStreetMap contributors. Imagery: Esri, Maxar, Earthstar Geographics. Elevation: AWS Terrain Tiles.
 
 ## Documentation
 
